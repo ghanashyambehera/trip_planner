@@ -1,0 +1,6 @@
+{
+  "cities": [
+    { "name": "London", "imageUrl": "/assets/cities/london.svg" },
+    { "name": "Paris", "imageUrl": "/assets/cities/paris.svg" }
+  ]
+}
